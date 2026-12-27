@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-27T03:44:42.762300+00:00",
+  "checked_at": "2026-12-27T13:17:41.394100+00:00",
   "certificate_store": "system",
   "sources": [
     {
@@ -14,7 +14,7 @@
       "attempts": 1,
       "http_status": 200,
       "content_type": "text/html",
-      "checked_at": "2026-12-27T03:44:41.990548+00:00"
+      "checked_at": "2026-12-27T13:16:50.644363+00:00"
     },
     {
       "url": "https://jeeadv.ac.in/",
@@ -27,7 +27,7 @@
       "attempts": 1,
       "http_status": 200,
       "content_type": "text/html; charset=utf-8",
-      "checked_at": "2026-12-27T03:44:41.909540+00:00"
+      "checked_at": "2026-12-27T13:16:48.926228+00:00"
     },
     {
       "url": "https://www.comedk.org/",
@@ -41,20 +41,18 @@
       "attempts": 1,
       "http_status": 200,
       "content_type": "text/html; charset=UTF-8",
-      "checked_at": "2026-12-27T03:44:42.108961+00:00"
+      "checked_at": "2026-12-27T13:16:50.959195+00:00"
     },
     {
       "url": "https://cetonline.karnataka.gov.in/kea/",
-      "ok": true,
-      "snippets": [
-        "\ud83c\udfdb\ufe0f PG College Portal 2026 \ud83c\udfdb\ufe0f B.ED.-2026 \u2013 COLLEGE PORTAL \ud83c\udfdb\ufe0f KREIS and EMRS School Portal 2027 \ud83c\udfab Hall Ticket Download \ud83d\udcc4 Key Answers Objection Link \ud83c\udf10 KEA Home Page \ud83c\udf93 Cetificate Downloads Karnataka State El",
-        "rtificates - Download Link New Compulsory Kannada Certificate \u2013 Download Link \ud83c\udf93 Admission Application, option entry, and enrolment for entrance exams. New UGCET (Undergraduate Common Entrance Test) - 2027 Colleg",
-        "tial Educational Institutions Society (KREIS)/ Ekalavya Model Residential School (EMRS) - 2027 College Logins B.ED.-2026 \u2013 COLLEGE PORTAL College Logins PG - 2026 College Portal link. College Logins UGCET"
-      ],
-      "attempts": 1,
-      "http_status": 200,
-      "content_type": "text/html",
-      "checked_at": "2026-12-27T03:44:42.423243+00:00"
+      "ok": false,
+      "snippets": [],
+      "attempts": 2,
+      "error": {
+        "category": "timeout",
+        "message": "Connection timed out: timed out"
+      },
+      "checked_at": "2026-12-27T13:17:41.393613+00:00"
     },
     {
       "url": "https://admissions.pes.edu/registration/index.html",
@@ -68,7 +66,7 @@
       "attempts": 1,
       "http_status": 200,
       "content_type": "text/html",
-      "checked_at": "2026-12-27T03:44:42.246403+00:00"
+      "checked_at": "2026-12-27T13:16:50.616068+00:00"
     },
     {
       "url": "https://www.iiseradmission.in/",
@@ -82,7 +80,7 @@
       "attempts": 1,
       "http_status": 200,
       "content_type": "text/html; charset=UTF-8",
-      "checked_at": "2026-12-27T03:44:42.285513+00:00"
+      "checked_at": "2026-12-27T13:16:52.157886+00:00"
     },
     {
       "url": "https://www.iiit.ac.in/undergraduate-admissions-2/ugee/",
@@ -96,21 +94,18 @@
       "attempts": 1,
       "http_status": 200,
       "content_type": "text/html; charset=UTF-8",
-      "checked_at": "2026-12-27T03:44:42.755295+00:00"
+      "checked_at": "2026-12-27T13:16:52.970682+00:00"
     },
     {
       "url": "https://ia.iiitd.ac.in/ia-impdates-btech.html",
-      "ok": true,
-      "snippets": [
-        "ur Career Infrastructure@IIITD Life@IIITD Contact Us B.Tech. Eligibilty Admission Process Application Process Important Dates Application Docket Program Fee Fellowships and Financial Support M.Tech. Eligibilty A",
-        "dmission Process Important Dates Application Docket Program Fee Fellowships and Financial Support Ph.D. Eligibilty Admission Process Application Docket Pr",
-        "ogram Fee Financial Support Follow Us Important Dates For B.Tech. AY 2027-2028 ( Click here for Online Applications ) \u25cf Admission Schedule Application Deadline Last Date for Score Sub",
-        "n (Tentative) Decision Notification Admission Fee Deposit Date Early Action January 18th, 2027 January 21st, 2027 February 1st, 2027 February 3rd-5th, 2027 February 19th, 2027 February 26th, 2027 Regular"
-      ],
+      "ok": false,
+      "snippets": [],
       "attempts": 1,
-      "http_status": 200,
-      "content_type": "text/html; charset=UTF-8",
-      "checked_at": "2026-12-27T03:44:42.761309+00:00"
+      "error": {
+        "category": "tls",
+        "message": "TLS handshake/certificate error: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1148)"
+      },
+      "checked_at": "2026-12-27T13:16:51.687749+00:00"
     }
   ]
 }
