@@ -1,4 +1,80 @@
 {
-  "checked_at": null,
-  "sources": []
+  "checked_at": "2026-12-27T03:33:48.099811+00:00",
+  "sources": [
+    {
+      "url": "https://admissions.bits-pilani.ac.in/FD/FD.html",
+      "ok": false,
+      "snippets": [],
+      "error": "URLError",
+      "checked_at": "2026-12-27T03:33:47.517260+00:00"
+    },
+    {
+      "url": "https://jeeadv.ac.in/",
+      "ok": true,
+      "snippets": [
+        "dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); JEE (Advanced) 2027 h5 { text-align: justify; } --> \u0938\u0902\u092f\u0941\u0915\u094d\u0924 \u092a\u094d\u0930\u0935\u0947\u0936 \u092a\u0930\u0940\u0915\u094d\u0937\u093e (\u0909\u091a\u094d\u091a) \u0968\u0966\u0968\u096d Joint Entrance Examination (Advanced) 2027 \u092d\u093e\u0930\u0924\u0940\u092f \u092a\u094d\u0930\u094c\u0926\u094d\u092f\u094b\u0917\u093f\u0915\u0940 \u0938\u0902\u0938\u094d\u0925\u093e\u0928 \u0926",
+        "nt Announcements Eligibility Criteria Link for Eligibility Criteria for appearing in JEE (Advanced) 2027. Posted on November 13, 2026, 17:00 IST Examination Date JEE (Advanced) 2027 will be held on May 23, 2027 (Sunday). Posted on November 13,",
+        "kkad IIT Patna IIT Roorkee IIT Ropar IIT Tirupati IIT (BHU) Varanasi \u2190 \u2192 Copyright \u00a9 JEE (Advanced) 2027. All Rights Reserved."
+      ],
+      "checked_at": "2026-12-27T03:33:47.647608+00:00"
+    },
+    {
+      "url": "https://www.comedk.org/",
+      "ok": true,
+      "snippets": [
+        "ner-content-left { position: relative !important; left: auto !important; top: auto !important; transform: none !important; text-align: center; z-index: 15; flex: 1; display: flex; justify-content: center; align-items: center; height: 400px; wid",
+        "r-content-right { position: relative !important; right: auto !important; top: auto !important; transform: none !important; text-align: center; z-index: 15; flex: 1; display: flex; flex-direction: column; justify-content: center; align-items: ce",
+        ".center-heading { color: #054b81; font-size: 36px; font-weight: 900; margin: 0 0 15px 0; text-transform: uppercase; letter-spacing: 1.5px; line-height: 1.1; max-width: 100%; text-align: center; } .center-paragraph { color: #333333; font-size:",
+        "16px; font-weight: 700; margin: 0; text-transform: uppercase; line-height: 1.5; max-width: 100%; text-align: center; letter-spacing: 0.5px; } .banner-middle-divider { color: #054b81; font-s"
+      ],
+      "checked_at": "2026-12-27T03:33:47.804332+00:00"
+    },
+    {
+      "url": "https://cetonline.karnataka.gov.in/kea/",
+      "ok": true,
+      "snippets": [
+        "ient); color: #fff; font-size: 1.5rem; box-shadow: 0 2px 10px var(--theme-shadow); transition: transform 0.25s ease, box-shadow 0.25s ease; flex-shrink: 0; line-height: 1; } .header-left .logo-wrapper:hover, .header-right .logo-wrapper:hover {",
+        "transform: scale(1.05); box-shadow: 0 4px 20px rgba(175, 18, 176, 0.25); } .logo-img { width: 52px; height: 52px; object-fit: contain; display: block",
+        "ight: 40px; } .kea-navbar .nav-link .nav-icon { font-size: 1.1rem; line-height: 1; transition: transform 0.3s ease; } .kea-navbar .nav-link .nav-label { transition: all 0.3s ease; } .kea-navbar .nav-link:hover { background: rgba(0, 0, 0, 0.04);",
+        "color: var(--theme-text-primary); text-decoration: none; transform: translateY(-1px); } .kea-navbar .nav-link:hover .nav-icon { transform: scale(1.15) rotate(-4deg); } .kea-navbar .nav-link.active-common {"
+      ],
+      "checked_at": "2026-12-27T03:33:48.098914+00:00"
+    },
+    {
+      "url": "https://admissions.pes.edu/registration/index.html",
+      "ok": true,
+      "snippets": [
+        "fore(j, f); })(window, document, 'script', 'dataLayer', 'GTM-PSFDM297'); pidTracker('57004'); //var deadline = new Date(\"April 14, 2024 23:59:00\").getTime(); var deadline = new Date(\"April 15, 2024 00:00:00\").getTime(); var x = setInterval(function",
+        "() { var now = new Date().getTime(); var t = deadline - now; var days = Math.floor(t / (1000 * 60 * 60 * 24)); var hours = Math.floor((t % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60)); var minute",
+        "#ffdd7d; } body, html { height: 100%; } #myBtn { display: none; position: fixed; bottom: 20px; transform: translateX(-50%); font-size: 18px; border: none; right: 30px; outline: none; background-color: #dbdbdb; color: #313131; cursor: pointer; p",
+        "/ Syllabus Important Dates Note Already Registered? Sign in Login to Your Account Sign in with your Registration no., Email ID and Date of birth. Required Enter Email Id. Enter a valid Email-Id. Date Date. Month Month. Year year. Forgot your username o"
+      ],
+      "checked_at": "2026-12-27T03:33:47.682606+00:00"
+    },
+    {
+      "url": "https://www.iiseradmission.in/",
+      "ok": true,
+      "snippets": [
+        "Home - Admissions Open 2027 | IISER Admissions 2027 IISER Admissions 2027 Home About Academic Programmes --> Admissions Admission Process Eligibility Criteria Seat Matrix (2,343 Seats) Fees & SAF Refund Rules Roun",
+        "d Wise Closing Ranks Forms & Certificates Aptitude Test IAT 2027 Overview Test Pattern & Marking Comprehensive Syllabus Computer Based Mock Test Important Dates & Schedule --> Important Dates Notices IISE",
+        "Rs Alumni FAQs Contact Search --> --> IISER Admissions 2027 \u00d7 Home About IISER TVM Academic Programmes Admission Process Aptitude Test (IAT) Soon Eligibility Criteria Soon Important Dates Soon Seat M",
+        "atrix Soon Fees & SAF Refund Soon Closing Ranks Soon Forms & Certificates Soon Notices & Updates Soon Participating IISERs Alumni Journeys FAQs Contact & Helpdesk \u00d7 IISER Aptitude Test (IAT 2027) S"
+      ],
+      "checked_at": "2026-12-27T03:33:47.732762+00:00"
+    },
+    {
+      "url": "https://ugadmissions.iiit.ac.in/",
+      "ok": false,
+      "snippets": [],
+      "error": "URLError",
+      "checked_at": "2026-12-27T03:33:47.535785+00:00"
+    },
+    {
+      "url": "https://ia.iiitd.ac.in/ia-impdates-btech.html",
+      "ok": false,
+      "snippets": [],
+      "error": "URLError",
+      "checked_at": "2026-12-27T03:33:47.683609+00:00"
+    }
+  ]
 }
