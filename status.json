@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-27T13:17:41.394100+00:00",
+  "checked_at": "2026-12-27T22:17:08.476262+00:00",
   "certificate_store": "system",
   "sources": [
     {
@@ -14,7 +14,7 @@
       "attempts": 1,
       "http_status": 200,
       "content_type": "text/html",
-      "checked_at": "2026-12-27T13:16:50.644363+00:00"
+      "checked_at": "2026-12-27T22:16:17.837121+00:00"
     },
     {
       "url": "https://jeeadv.ac.in/",
@@ -27,7 +27,7 @@
       "attempts": 1,
       "http_status": 200,
       "content_type": "text/html; charset=utf-8",
-      "checked_at": "2026-12-27T13:16:48.926228+00:00"
+      "checked_at": "2026-12-27T22:16:16.541049+00:00"
     },
     {
       "url": "https://www.comedk.org/",
@@ -41,7 +41,7 @@
       "attempts": 1,
       "http_status": 200,
       "content_type": "text/html; charset=UTF-8",
-      "checked_at": "2026-12-27T13:16:50.959195+00:00"
+      "checked_at": "2026-12-27T22:16:18.098445+00:00"
     },
     {
       "url": "https://cetonline.karnataka.gov.in/kea/",
@@ -52,7 +52,7 @@
         "category": "timeout",
         "message": "Connection timed out: timed out"
       },
-      "checked_at": "2026-12-27T13:17:41.393613+00:00"
+      "checked_at": "2026-12-27T22:17:08.475703+00:00"
     },
     {
       "url": "https://admissions.pes.edu/registration/index.html",
@@ -66,7 +66,7 @@
       "attempts": 1,
       "http_status": 200,
       "content_type": "text/html",
-      "checked_at": "2026-12-27T13:16:50.616068+00:00"
+      "checked_at": "2026-12-27T22:16:18.215215+00:00"
     },
     {
       "url": "https://www.iiseradmission.in/",
@@ -80,7 +80,7 @@
       "attempts": 1,
       "http_status": 200,
       "content_type": "text/html; charset=UTF-8",
-      "checked_at": "2026-12-27T13:16:52.157886+00:00"
+      "checked_at": "2026-12-27T22:16:19.060353+00:00"
     },
     {
       "url": "https://www.iiit.ac.in/undergraduate-admissions-2/ugee/",
@@ -94,7 +94,7 @@
       "attempts": 1,
       "http_status": 200,
       "content_type": "text/html; charset=UTF-8",
-      "checked_at": "2026-12-27T13:16:52.970682+00:00"
+      "checked_at": "2026-12-27T22:16:20.054497+00:00"
     },
     {
       "url": "https://ia.iiitd.ac.in/ia-impdates-btech.html",
@@ -105,7 +105,7 @@
         "category": "tls",
         "message": "TLS handshake/certificate error: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1148)"
       },
-      "checked_at": "2026-12-27T13:16:51.687749+00:00"
+      "checked_at": "2026-12-27T22:16:19.050061+00:00"
     }
   ]
 }
