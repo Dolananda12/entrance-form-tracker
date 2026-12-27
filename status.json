@@ -1,80 +1,116 @@
 {
-  "checked_at": "2026-12-27T03:36:00.320599+00:00",
+  "checked_at": "2026-12-27T03:44:42.762300+00:00",
+  "certificate_store": "system",
   "sources": [
     {
-      "url": "https://admissions.bits-pilani.ac.in/FD/FD.html",
-      "ok": false,
-      "snippets": [],
-      "error": "URLError",
-      "checked_at": "2026-12-27T03:35:40.549794+00:00"
+      "url": "https://www.bitsadmission.com/FD/FD.html",
+      "ok": true,
+      "snippets": [
+        "Notice:- Application form will be live by 28-DEC-2026 (tentative). Beware of fraudulent calls, emails, SMS, and social media messages c",
+        "on \u276f Admission Modality \u276f Scholarships \u276f Past BITSAT Cut Off Scores \u276f Fee Structure (2026-2027) \u276f BITSAT FAQs \u276f Webinar links \u276f International Collaborations: BITS-RMIT Higher Education Programs \u276f BITS-UB",
+        "rams \u276f BITS-RPI 2+2 Programs \u276f Notices All BITSAT Board Topper International 2+2 Notice:- Application form will be live by 28-DEC-2026 (tentative). Notice:- Application form will be live by 28-DEC-2026 (tentativ",
+        "E), Electronics and Communication (ECE), and Computer Science (CS). Click here for more information . University at Buffalo (UB), USA BITS Pilani has collaborated with the University at Buffalo, also know"
+      ],
+      "attempts": 1,
+      "http_status": 200,
+      "content_type": "text/html",
+      "checked_at": "2026-12-27T03:44:41.990548+00:00"
     },
     {
       "url": "https://jeeadv.ac.in/",
       "ok": true,
       "snippets": [
-        "dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); JEE (Advanced) 2027 h5 { text-align: justify; } --> \u0938\u0902\u092f\u0941\u0915\u094d\u0924 \u092a\u094d\u0930\u0935\u0947\u0936 \u092a\u0930\u0940\u0915\u094d\u0937\u093e (\u0909\u091a\u094d\u091a) \u0968\u0966\u0968\u096d Joint Entrance Examination (Advanced) 2027 \u092d\u093e\u0930\u0924\u0940\u092f \u092a\u094d\u0930\u094c\u0926\u094d\u092f\u094b\u0917\u093f\u0915\u0940 \u0938\u0902\u0938\u094d\u0925\u093e\u0928 \u0926",
-        "nt Announcements Eligibility Criteria Link for Eligibility Criteria for appearing in JEE (Advanced) 2027. Posted on November 13, 2026, 17:00 IST Examination Date JEE (Advanced) 2027 will be held on May 23, 2027 (Sunday). Posted on November 13,",
-        "kkad IIT Patna IIT Roorkee IIT Ropar IIT Tirupati IIT (BHU) Varanasi \u2190 \u2192 Copyright \u00a9 JEE (Advanced) 2027. All Rights Reserved."
+        "JEE (Advanced) 2027 \u0938\u0902\u092f\u0941\u0915\u094d\u0924 \u092a\u094d\u0930\u0935\u0947\u0936 \u092a\u0930\u0940\u0915\u094d\u0937\u093e (\u0909\u091a\u094d\u091a) \u0968\u0966\u0968\u096d Joint Entrance Examination (Advanced) 2027 \u092d\u093e\u0930\u0924\u0940\u092f \u092a\u094d\u0930\u094c\u0926\u094d\u092f\u094b\u0917\u093f\u0915\u0940 \u0938\u0902\u0938\u094d\u0925\u093e\u0928 \u0926\u093f\u0932",
+        "ements Eligibility Criteria Link for Eligibility Criteria for appearing in JEE (Advanced) 2027. Posted on November 13, 2026, 17:00 IST Examination Date JEE (Advanced) 2027 will be held on May 23, 2027 (Su",
+        "atna IIT Roorkee IIT Ropar IIT Tirupati IIT (BHU) Varanasi \u2190 \u2192 Copyright \u00a9 JEE (Advanced) 2027. All Rights Reserved."
       ],
-      "checked_at": "2026-12-27T03:35:39.860929+00:00"
+      "attempts": 1,
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "checked_at": "2026-12-27T03:44:41.909540+00:00"
     },
     {
       "url": "https://www.comedk.org/",
       "ok": true,
       "snippets": [
-        "ner-content-left { position: relative !important; left: auto !important; top: auto !important; transform: none !important; text-align: center; z-index: 15; flex: 1; display: flex; justify-content: center; align-items: center; height: 400px; wid",
-        "r-content-right { position: relative !important; right: auto !important; top: auto !important; transform: none !important; text-align: center; z-index: 15; flex: 1; display: flex; flex-direction: column; justify-content: center; align-items: ce",
-        ".center-heading { color: #054b81; font-size: 36px; font-weight: 900; margin: 0 0 15px 0; text-transform: uppercase; letter-spacing: 1.5px; line-height: 1.1; max-width: 100%; text-align: center; } .center-paragraph { color: #333333; font-size:",
-        "16px; font-weight: 700; margin: 0; text-transform: uppercase; line-height: 1.5; max-width: 100%; text-align: center; letter-spacing: 0.5px; } .banner-middle-divider { color: #054b81; font-s"
+        "tails About UGET and Notification 2019 UGET News 2019 UGET 2019 Counselling Exam Details -2027 About Exam Courses Offered Comed Kares Member Institutions Contact Us Click Here for Notification of COMEDK U",
+        "GET 2027 Exam Date Our Helpline number: 7259466698, or Write to studenthelpdesk@comedk.org Click Here for Notification",
+        "of COMEDK UGET 2027 Exam Date Notifications Click Here for Notification of COMEDK UGET 2027 Exam Date Notified on 14.12.2026 Important Links About us Karnataka Professional Colleges Foundation, in thei",
+        "ocedure to determine merit of students seeking admission to the member institutions, have formed \u201cConsortium of Medical, Engineering and Dental Colleges of Karnataka\u201d (COMEDK). COMEDK has been assigned th"
       ],
-      "checked_at": "2026-12-27T03:35:42.009029+00:00"
+      "attempts": 1,
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "checked_at": "2026-12-27T03:44:42.108961+00:00"
     },
     {
       "url": "https://cetonline.karnataka.gov.in/kea/",
-      "ok": false,
-      "snippets": [],
-      "error": "URLError",
-      "checked_at": "2026-12-27T03:36:00.320119+00:00"
+      "ok": true,
+      "snippets": [
+        "\ud83c\udfdb\ufe0f PG College Portal 2026 \ud83c\udfdb\ufe0f B.ED.-2026 \u2013 COLLEGE PORTAL \ud83c\udfdb\ufe0f KREIS and EMRS School Portal 2027 \ud83c\udfab Hall Ticket Download \ud83d\udcc4 Key Answers Objection Link \ud83c\udf10 KEA Home Page \ud83c\udf93 Cetificate Downloads Karnataka State El",
+        "rtificates - Download Link New Compulsory Kannada Certificate \u2013 Download Link \ud83c\udf93 Admission Application, option entry, and enrolment for entrance exams. New UGCET (Undergraduate Common Entrance Test) - 2027 Colleg",
+        "tial Educational Institutions Society (KREIS)/ Ekalavya Model Residential School (EMRS) - 2027 College Logins B.ED.-2026 \u2013 COLLEGE PORTAL College Logins PG - 2026 College Portal link. College Logins UGCET"
+      ],
+      "attempts": 1,
+      "http_status": 200,
+      "content_type": "text/html",
+      "checked_at": "2026-12-27T03:44:42.423243+00:00"
     },
     {
       "url": "https://admissions.pes.edu/registration/index.html",
       "ok": true,
       "snippets": [
-        "fore(j, f); })(window, document, 'script', 'dataLayer', 'GTM-PSFDM297'); pidTracker('57004'); //var deadline = new Date(\"April 14, 2024 23:59:00\").getTime(); var deadline = new Date(\"April 15, 2024 00:00:00\").getTime(); var x = setInterval(function",
-        "() { var now = new Date().getTime(); var t = deadline - now; var days = Math.floor(t / (1000 * 60 * 60 * 24)); var hours = Math.floor((t % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60)); var minute",
-        "#ffdd7d; } body, html { height: 100%; } #myBtn { display: none; position: fixed; bottom: 20px; transform: translateX(-50%); font-size: 18px; border: none; right: 30px; outline: none; background-color: #dbdbdb; color: #313131; cursor: pointer; p",
-        "/ Syllabus Important Dates Note Already Registered? Sign in Login to Your Account Sign in with your Registration no., Email ID and Date of birth. Required Enter Email Id. Enter a valid Email-Id. Date Date. Month Month. Year year. Forgot your username o"
+        "Important Dates Note Already Registered? Sign in Login to Your Account Sign in with your Registration no., Email ID and Date of birth. Required Enter Email Id. Enter a valid Email-Id. Date Date. Month Month. Yea",
+        "r year. Forgot your username or password? Recover account Admissions 2027 Regis Choose your program to register PESU will use only JEE Main and KCET scores for B.Tech Admissions Engin",
+        "M.Sc. Psychology Law BBA, LLB (Hons) BA, LLB (Hons) B.Com, LLB (Hons) LLB (Hons) Computer Applications BCA MCA Arts B.A (Gen / Hons) Performing Arts Journalism and Mass Communication B.Sc. (Hons) Journalism and",
+        "ology Research Doctor of Philosophy (Ph.D) M.Tech by Research Already Registered? Sign in Registration Fee: Rs. 1200 Select Program Fill Basic Info Pay Fee Complete Application PESU will use only JEE Main and KCE"
       ],
-      "checked_at": "2026-12-27T03:35:41.318779+00:00"
+      "attempts": 1,
+      "http_status": 200,
+      "content_type": "text/html",
+      "checked_at": "2026-12-27T03:44:42.246403+00:00"
     },
     {
       "url": "https://www.iiseradmission.in/",
       "ok": true,
       "snippets": [
-        "Home - Admissions Open 2027 | IISER Admissions 2027 IISER Admissions 2027 Home About Academic Programmes --> Admissions Admission Process Eligibility Criteria Seat Matrix (2,343 Seats) Fees & SAF Refund Rules Roun",
-        "d Wise Closing Ranks Forms & Certificates Aptitude Test IAT 2027 Overview Test Pattern & Marking Comprehensive Syllabus Computer Based Mock Test Important Dates & Schedule --> Important Dates Notices IISE",
-        "Rs Alumni FAQs Contact Search --> --> IISER Admissions 2027 \u00d7 Home About IISER TVM Academic Programmes Admission Process Aptitude Test (IAT) Soon Eligibility Criteria Soon Important Dates Soon Seat M",
-        "atrix Soon Fees & SAF Refund Soon Closing Ranks Soon Forms & Certificates Soon Notices & Updates Soon Participating IISERs Alumni Journeys FAQs Contact & Helpdesk \u00d7 IISER Aptitude Test (IAT 2027) S"
+        "Home - Admissions Open 2027 | IISER Admissions 2027 IISER Admissions 2027 Home Admissions Admission Process Eligibility Criteria Seat Matrix (2,343 Seats) Fees & SAF Refund Rules Roun",
+        "d Wise Closing Ranks Forms & Certificates Aptitude Test IAT 2027 Overview Test Pattern & Marking Comprehensive Syllabus Computer Based Mock Test Important Dates Notices IISER",
+        "s Alumni FAQs Contact IISER Admissions 2027 \u00d7 Home About IISER TVM Academic Programmes Admission Process Aptitude Test (IAT) Soon Eligibility Criteria So",
+        "on Important Dates Soon Seat Matrix Soon Fees & SAF Refund Soon Closing Ranks Soon Forms & Certificates Soon Notices & Updates Soon Participating IISERs Alumni Journeys FAQs Contact & Helpdesk \u00d7 II"
       ],
-      "checked_at": "2026-12-27T03:35:41.210550+00:00"
+      "attempts": 1,
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "checked_at": "2026-12-27T03:44:42.285513+00:00"
     },
     {
-      "url": "https://ugadmissions.iiit.ac.in/",
+      "url": "https://www.iiit.ac.in/undergraduate-admissions-2/ugee/",
       "ok": true,
       "snippets": [
-        "dding-bottom: calc(0.667em + 2px);padding-left: calc(1.333em + 2px);text-decoration: none;text-transform: inherit;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--c",
-        ": 0; } figure img { max-width: 100%; } figure figcaption { color: var(--color-text-secondary); } /* Forms */ button:disabled, input:disabled { background: var(--color-bg-secondary); border-color: var(--color-bg-secondary); color: var(--color-te",
-        "xt-secondary); cursor: not-allowed; } button[disabled]:hover { filter: none; } form { border: 1px solid var(--color-bg-secondary); border-radius: var(--border-radius); box-shadow: var(--box-shadow) var(--color-shadow); disp",
-        "dth-card-wide); min-width: var(--width-card); padding: 1.5rem; text-align: var(--justify-normal); } form header { margin: 1.5rem 0; padding: 1.5rem 0; } input, label, select, textarea { display: block; font-size: inherit; max-width: var(--width"
+        "arch Aptitude test for 120 minutes. Shortlisting: Applicants will be filtered based on performance in SUPR, and then ranked on REAP score in order to shortlist for the interview. There will be negative ma",
+        "rking of 25% in both the sections. Date of the examination: 2nd May 2026, 09:00 AM to 12:00 Noon The exam will be held in multiple centres across many cities ( List of Centers ) In",
+        "w on campus. The decision on final offer of admission is solely based on the interview performance and the decision of the interview committee is final. Date of interviews: 4th to 6th June 2026 (On campus",
+        "hortlisted for interviews for admission this year through the UGEE mode. In addition, the application fee for women applicants has been reduced to Rs. 1550. The fee for all other applicants is Rs. 3100. What do"
       ],
-      "checked_at": "2026-12-27T03:35:43.213580+00:00"
+      "attempts": 1,
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "checked_at": "2026-12-27T03:44:42.755295+00:00"
     },
     {
       "url": "https://ia.iiitd.ac.in/ia-impdates-btech.html",
-      "ok": false,
-      "snippets": [],
-      "error": "URLError",
-      "checked_at": "2026-12-27T03:35:40.376703+00:00"
+      "ok": true,
+      "snippets": [
+        "ur Career Infrastructure@IIITD Life@IIITD Contact Us B.Tech. Eligibilty Admission Process Application Process Important Dates Application Docket Program Fee Fellowships and Financial Support M.Tech. Eligibilty A",
+        "dmission Process Important Dates Application Docket Program Fee Fellowships and Financial Support Ph.D. Eligibilty Admission Process Application Docket Pr",
+        "ogram Fee Financial Support Follow Us Important Dates For B.Tech. AY 2027-2028 ( Click here for Online Applications ) \u25cf Admission Schedule Application Deadline Last Date for Score Sub",
+        "n (Tentative) Decision Notification Admission Fee Deposit Date Early Action January 18th, 2027 January 21st, 2027 February 1st, 2027 February 3rd-5th, 2027 February 19th, 2027 February 26th, 2027 Regular"
+      ],
+      "attempts": 1,
+      "http_status": 200,
+      "content_type": "text/html; charset=UTF-8",
+      "checked_at": "2026-12-27T03:44:42.761309+00:00"
     }
   ]
 }
