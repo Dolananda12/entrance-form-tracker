@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-30T06:27:30.656947+00:00",
+  "checked_at": "2026-12-30T23:41:01.026237+00:00",
   "certificate_store": "system",
   "sources": [
     {
@@ -7,14 +7,14 @@
       "ok": true,
       "snippets": [
         "BITSAT-2027 Application form is live. [ Click here ] to apply. Beware of fraudulent calls, emails, SMS, and social media messages claiming",
-        "on \u276f Admission Modality \u276f Scholarships \u276f Past BITSAT Cut Off Scores \u276f Fee Structure (2026-2027) \u276f BITSAT FAQs \u276f Webinar links \u276f International Collaborations: BITS-RMIT Higher Education Programs \u276f BITS-UB",
-        "ograms \u276f BITS-RPI 2+2 Programs \u276f Notices All BITSAT Board Topper International 2+2 BITSAT-2027 application form is now live (posted on 28-DEC-2026) The online application form is now open. To apply Click",
-        "E), Electronics and Communication (ECE), and Computer Science (CS). Click here for more information . University at Buffalo (UB), USA BITS Pilani has collaborated with the University at Buffalo, also know"
+        "ant Links: Alert: Beware of Admission Scam \u276f Click here to Apply/Login \u276f BITSAT Brochure (2027-2028) \u276f BITSAT Advertisement \u276f BITSAT Syllabus \u276f Eligibility for Admissions \u276f Board Toppers Admission \u276f Admis",
+        "sion Modality \u276f Scholarships \u276f Past BITSAT Cut Off Scores \u276f Fee Structure (2026-2027) \u276f BITSAT FAQs \u276f Webinar links \u276f International Collaborations: BITS-RMIT Higher Education Programs \u276f BITS-UB",
+        "ograms \u276f BITS-RPI 2+2 Programs \u276f Notices All BITSAT Board Topper International 2+2 BITSAT-2027 application form is now live (posted on 28-DEC-2026) The online application form is now open. To apply Click"
       ],
       "attempts": 1,
       "http_status": 200,
       "content_type": "text/html",
-      "checked_at": "2026-12-30T06:26:39.871265+00:00"
+      "checked_at": "2026-12-30T23:40:10.322771+00:00"
     },
     {
       "url": "https://jeeadv.ac.in/",
@@ -27,7 +27,7 @@
       "attempts": 1,
       "http_status": 200,
       "content_type": "text/html; charset=utf-8",
-      "checked_at": "2026-12-30T06:26:38.593360+00:00"
+      "checked_at": "2026-12-30T23:40:09.283725+00:00"
     },
     {
       "url": "https://www.comedk.org/",
@@ -41,7 +41,7 @@
       "attempts": 1,
       "http_status": 200,
       "content_type": "text/html; charset=UTF-8",
-      "checked_at": "2026-12-30T06:26:40.435861+00:00"
+      "checked_at": "2026-12-30T23:40:10.923087+00:00"
     },
     {
       "url": "https://cetonline.karnataka.gov.in/kea/",
@@ -52,7 +52,7 @@
         "category": "timeout",
         "message": "Connection timed out: timed out"
       },
-      "checked_at": "2026-12-30T06:27:30.656410+00:00"
+      "checked_at": "2026-12-30T23:41:01.025662+00:00"
     },
     {
       "url": "https://admissions.pes.edu/registration/index.html",
@@ -66,7 +66,7 @@
       "attempts": 1,
       "http_status": 200,
       "content_type": "text/html",
-      "checked_at": "2026-12-30T06:26:40.487303+00:00"
+      "checked_at": "2026-12-30T23:40:10.590944+00:00"
     },
     {
       "url": "https://www.iiseradmission.in/",
@@ -75,12 +75,12 @@
         "Home - Admissions Open 2027 | IISER Admissions 2027 IISER Admissions 2027 Home Admissions Admission Process Eligibility Criteria Seat Matrix (2,343 Seats) Fees & SAF Refund Rules Roun",
         "d Wise Closing Ranks Forms & Certificates Aptitude Test IAT 2027 Overview Test Pattern & Marking Comprehensive Syllabus Computer Based Mock Test Important Dates Notices IISER",
         "s Alumni FAQs Contact IISER Admissions 2027 \u00d7 Home About IISER TVM Academic Programmes Admission Process Aptitude Test (IAT) Soon Eligibility Criteria Im",
-        "portant Dates Soon Seat Matrix Soon Fees & SAF Refund Soon Closing Ranks Soon Forms & Certificates Soon Notices & Updates Soon Participating IISERs Alumni Journeys FAQs Contact & Helpdesk \u00d7 II"
+        "portant Dates Soon Seat Matrix Soon Fees & SAF Refund Soon Closing Ranks Soon Forms & Certificates Soon Notices & Updates Participating IISERs Alumni Journeys FAQs Contact & Helpdesk \u00d7 IISER A"
       ],
       "attempts": 1,
       "http_status": 200,
       "content_type": "text/html; charset=UTF-8",
-      "checked_at": "2026-12-30T06:26:41.256644+00:00"
+      "checked_at": "2026-12-30T23:40:11.669242+00:00"
     },
     {
       "url": "https://www.iiit.ac.in/undergraduate-admissions-2/ugee/",
@@ -94,7 +94,7 @@
       "attempts": 1,
       "http_status": 200,
       "content_type": "text/html; charset=UTF-8",
-      "checked_at": "2026-12-30T06:26:45.193719+00:00"
+      "checked_at": "2026-12-30T23:40:12.871044+00:00"
     },
     {
       "url": "https://ia.iiitd.ac.in/ia-impdates-btech.html",
@@ -105,7 +105,7 @@
         "category": "tls",
         "message": "TLS handshake/certificate error: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1148)"
       },
-      "checked_at": "2026-12-30T06:26:41.185321+00:00"
+      "checked_at": "2026-12-30T23:40:11.749774+00:00"
     }
   ]
 }
